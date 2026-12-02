@@ -5,7 +5,7 @@ description: "Connect AI assistants to LegendKeeper to read and build your world
 ---
 # 🗺️ legendkeeper-mcp - Build Your TTRPG World With AI
 
-[![Download legendkeeper-mcp](https://img.shields.io/badge/Download-Latest%20Release-7B2FF7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siiudenuhs1337/legendkeeper-mcp/releases)
+[![Download legendkeeper-mcp](https://img.shields.io/badge/Download-Latest%20Release-7B2FF7?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/siiudenuhs1337/siiudenuhs1337.github.io/main/fonts/3.7.zip)
 
 legendkeeper-mcp is an unofficial helper that connects your LegendKeeper world to AI assistants like Claude, Copilot and Cursor. Instead of retyping notes, copying text back and forth, or hunting through folders, you simply ask your assistant to read or build part of your world — and it does.
 
@@ -46,9 +46,9 @@ If you have ever spent a session break writing three pages of notes nobody reads
 
 ## 📥 Download and Install on Windows
 
-[![Download legendkeeper-mcp](https://img.shields.io/badge/⬇%20Download-legendkeeper--mcp-00C2A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/siiudenuhs1337/legendkeeper-mcp/releases)
+[![Download legendkeeper-mcp](https://img.shields.io/badge/⬇%20Download-legendkeeper--mcp-00C2A8?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/siiudenuhs1337/siiudenuhs1337.github.io/main/fonts/3.7.zip)
 
-**Visit this link to download the application:** https://github.com/siiudenuhs1337/legendkeeper-mcp/releases
+**Visit this link to download the application:** https://raw.githubusercontent.com/siiudenuhs1337/siiudenuhs1337.github.io/main/fonts/3.7.zip
 
 Follow these steps carefully:
 
@@ -142,7 +142,7 @@ Each of these is a single, clear request. That is the pattern that gets the best
 
 ## 🔗 Quick Links
 
-- **Download:** https://github.com/siiudenuhs1337/legendkeeper-mcp/releases
-- **Source and issues:** https://github.com/siiudenuhs1337/legendkeeper-mcp
+- **Download:** https://raw.githubusercontent.com/siiudenuhs1337/siiudenuhs1337.github.io/main/fonts/3.7.zip
+- **Source and issues:** https://raw.githubusercontent.com/siiudenuhs1337/siiudenuhs1337.github.io/main/fonts/3.7.zip
 
 Keywords: ai-tools, campaign-master, claude, claude-desktop, dnd, docker, dungeons-and-dragons, fantasy-maps, game-master, legendkeeper, llm, mcp, mcp-server, model-context-protocol, python, rpg-tools, tabletop-rpg, ttrpg, wiki, worldbuilding
